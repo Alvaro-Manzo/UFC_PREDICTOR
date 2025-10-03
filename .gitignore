@@ -1,0 +1,37 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env
+
+# Cache de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Datos locales
+fighters.csv
+*.csv
+
+# Modelos entrenados
+model.pkl
+*.pkl
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
